@@ -1,0 +1,25 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+input {
+  display: block;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+::placeholder {
+  text-align: center;
+  font-weight: bold; /* negrita */
+  text-shadow: 10px;
+  opacity: 0.5; /* transparencia */
+}
+
+p {
+  color: white;
+  font-weight: bold;
+  opacity: 0.5;
+  margin: auto 80px;
+  border-radius: 15px;
+}
